@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+#Bash
+*.log
+.env
+.DS_Store
+Thumbs.db
+
