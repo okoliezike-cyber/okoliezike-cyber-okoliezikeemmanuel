@@ -1,0 +1,68 @@
+00:00:00.006031 main     VirtualBox COM Server 7.2.4 r170995 win.amd64 (Oct 17 2025 12:31:09) release log
+00:00:00.006037 main     Log opened 2025-11-27T10:21:18.392367300Z
+00:00:00.006037 main     Build Type: release
+00:00:00.006046 main     OS Product: Windows 10
+00:00:00.006156 main     OS Release: 10.0.19045.6456
+00:00:00.006157 main     OS Service Pack: 
+00:00:00.033197 main     DMI Product Name: HP EliteBook 840 G4
+00:00:00.047528 main     DMI Product Version:  
+00:00:00.047540 main     Firmware type: UEFI
+00:00:00.047963 main     Secure Boot: Disabled
+00:00:00.047979 main     Host RAM: 8035MB (7.8GB) total, 3271MB (3.1GB) available
+00:00:00.047985 main     Executable: C:\Program Files\Oracle\VirtualBox\VBoxSVC.exe
+00:00:00.047986 main     Process ID: 9900
+00:00:00.047986 main     Package type: WINDOWS_64BITS_GENERIC
+00:00:00.048277 main     Windows Features:
+00:00:00.048278 main       Core Isolation (Memory Integrity): Not supported
+00:00:00.120149          VirtualBox: object creation starts
+00:00:00.121371          Home directory: 'C:\Users\user\.VirtualBox'
+00:00:00.122044          Installed Drivers:
+00:00:00.130229            C:\WINDOWS\system32\DRIVERS\VBoxNetLwf.sys (Version: 7.2.4.20995)
+00:00:00.131800            C:\WINDOWS\system32\DRIVERS\VBoxUSBMon.sys (Version: 7.2.4.20995)
+00:00:00.132799            C:\WINDOWS\system32\DRIVERS\VBoxSup.sys (Version: 7.2.4.20995)
+00:00:00.134505            C:\WINDOWS\system32\DRIVERS\VBoxNetAdp6.sys (Version: 7.2.4.20995)
+00:00:00.169579          Loading settings file "C:\Users\user\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:00.175715          usbLibGetDevices: Starting USB device enumeration
+00:00:00.187186          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&15417876&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 7
+00:00:00.187383          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&15417876&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 8
+00:00:00.187733          Getting USB descriptor (id 0) failed (dwErr=31) on hub USB#ROOT_HUB30#4&15417876&0&0#{f18a0e88-c30c-11d0-8815-00a0c906bed8} port 9
+00:00:00.194379          usbLibGetDevices: Found 5 USB devices, 0 captured
+00:00:00.198435          USB: Unknown USB device detected (idVendor: 0x04f2, idProduct: 0xb5ae)
+00:00:00.200803          USB: Unknown USB device detected (idVendor: 0x8087, idProduct: 0x0a2b)
+00:00:00.410963          netIfIsWireless: CreateFile on '\\.\{A6929011-9B4F-40A6-BAA2-E42E3CD885D8}' failed with rcWin=2 (0x2) - ignoring
+00:00:00.420678          HostDnsMonitor: initializing
+00:00:00.432685          HostDnsMonitor: updating information
+00:00:00.433584          HostDnsMonitor: old information
+00:00:00.433586            no server entries
+00:00:00.433588            no domain set
+00:00:00.433588            no search string entries
+00:00:00.433588          HostDnsMonitor: new information
+00:00:00.433589            server 1: 208.67.222.222
+00:00:00.433590            server 2: 141.1.1.1
+00:00:00.433590            no domain set
+00:00:00.433591            no search string entries
+00:00:00.528804          VD: VDInit finished with VINF_SUCCESS
+00:00:00.887203          Platform architecture set to 'x86'
+00:00:00.912528          Loading settings file "C:\Users\user\VirtualBox VMs\Xempire\Xempire.vbox" with version "1.19-windows"
+00:00:00.918018          Platform architecture set to 'x86'
+00:00:00.972886          OCI: Local config file 'C:\Users\user\.VirtualBox\oci_config' does not exist
+00:00:00.973105          OCI: Original config file 'C:\Users\user\.oci\config' does not exist
+00:00:00.973108          OCI: Reading profiles finished with status ERROR_SUCCESS
+00:00:00.974227          ExtPack: Created cloud provider 'OCI' (hrc=ERROR_SUCCESS)
+00:00:00.974501          VirtualBox: object created
+00:00:02.169448          Saving settings file "C:\Users\user\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:02.174818          Finished saving settings file "C:\Users\user\.VirtualBox\VirtualBox.xml"
+00:00:02.209566          Saving settings file "C:\Users\user\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:02.221063          Finished saving settings file "C:\Users\user\.VirtualBox\VirtualBox.xml"
+00:00:02.221892          Saving settings file "C:\Users\user\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:02.233019          Finished saving settings file "C:\Users\user\.VirtualBox\VirtualBox.xml"
+00:00:02.233777          Saving settings file "C:\Users\user\.VirtualBox\VirtualBox.xml" with version "1.12-windows"
+00:00:02.244664          Finished saving settings file "C:\Users\user\.VirtualBox\VirtualBox.xml"
+00:00:02.474833          ERROR [COM]: aRC=VBOX_E_OBJECT_NOT_FOUND (0x80bb0001) aIID={5bfd8965-b81b-469f-8649-f717ce97a5d5} aComponent={NvramStoreWrap} aText={The UEFI NVRAM file is not existing for this machine}, preserve=false aResultDetail=0
+00:00:02.721802          ERROR [COM]: aRC=VBOX_E_INVALID_VM_STATE (0x80bb0002) aIID={e36a5081-a82a-40bd-9e4e-42a44d6ce50f} aComponent={MachineWrap} aText={The machine is not mutable, saved or running (state is Saved)}, preserve=false aResultDetail=0
+00:00:19.044866 main     VirtualBox: object deletion starts
+00:00:19.069971 main     ERROR [COM]: aRC=VBOX_E_OBJECT_IN_USE (0x80bb000c) aIID={7d510820-a678-4730-a862-818dcd3fbed0} aComponent={MediumWrap} aText={Medium 'C:\Users\user\VirtualBox VMs\Xempire\Xempire.vdi' cannot be closed because it is still attached to 1 virtual machines}, preserve=false aResultDetail=0
+00:00:19.077160 main     HostDnsMonitor: shutting down ...
+00:00:19.077371 main     HostDnsMonitor: shut down
+00:00:19.083947 Watcher  ERROR [COM]: aRC=E_ACCESSDENIED (0x80070005) aIID={2ce10519-3c09-45d8-a12d-e887786146b7} aComponent={VirtualBoxWrap} aText={The object is not ready}, preserve=false aResultDetail=0
+00:00:19.085533 main     VirtualBox: object deleted

@@ -1,0 +1,22 @@
+00:00:01.571644 VirtualBox GUI VM Selector Window 7.2.4 r170995 win.amd64 (Oct 17 2025 12:31:09) release log
+00:00:01.571647 Log opened 2025-11-27T10:21:19.533273100Z
+00:00:01.571648 Build Type: release
+00:00:01.571649 OS Product: Windows 10
+00:00:01.571738 OS Release: 10.0.19045.6456
+00:00:01.571739 OS Service Pack: 
+00:00:01.587863 DMI Product Name: HP EliteBook 840 G4
+00:00:01.593366 DMI Product Version:  
+00:00:01.593387 Firmware type: UEFI
+00:00:01.594095 Secure Boot: Disabled
+00:00:01.594110 Host RAM: 8035MB (7.8GB) total, 3272MB (3.1GB) available
+00:00:01.594117 Executable: C:\Program Files\Oracle\VirtualBox\VirtualBox.exe
+00:00:01.594118 Process ID: 12052
+00:00:01.594119 Package type: WINDOWS_64BITS_GENERIC
+00:00:01.594119 Windows Features:
+00:00:01.594120   Core Isolation (Memory Integrity): Not supported
+00:00:01.594408 Qt version: 6.8.0
+00:00:01.595459 GUI: UIMediumEnumerator: Initial medium-enumeration finished!
+00:00:01.620448 GUI: UIMediumEnumerator: Medium-enumeration started...
+00:00:02.843460 GUI: UIMediumEnumerator: Medium-enumeration finished!
+00:00:13.748623 GUI: UICommon: Handling aboutToQuit request..
+00:00:14.546341 GUI: UICommon: aboutToQuit request handled!
