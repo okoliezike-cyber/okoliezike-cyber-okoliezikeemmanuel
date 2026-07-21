@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Device Information & Network Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>DEVICE INFORMATION & NETWORK ANALYZER</h1>
+
+    <h3 id="status">🟢 ONLINE</h3>
+
+    <h3 id="clock"></h3>
+
+    <div class="buttons">
+        <button onclick="getDeviceInfo()">Scan Device</button>
+        <button onclick="getLocation()">Get GPS Location</button>
+    </div>
+
+    <div class="card">
+        <h2>Device Information</h2>
+        <div id="deviceCard"></div>
+    </div>
+
+    <div class="card">
+        <h2>Network Information</h2>
+        <div id="networkCard"></div>
+    </div>
+
+    <div class="card">
+        <h2>GPS Location</h2>
+        <div id="gpsCard"></div>
+    </div>
+
+    <div id="map"></div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
